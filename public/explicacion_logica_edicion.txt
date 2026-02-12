@@ -1,0 +1,28 @@
+Explicación de mi lógica paso a paso para la edición
+
+1.  Eliminé las variables globales:
+    Decidí quitar las variables `editando` y `idProductoEditar` que tenía antes fuera de las funciones. Así mantengo el código más limpio y evito estados globales complicados.
+
+2.  Simplifiqué la función de Registro (`registrarProducto`):
+    Ahora mi función `registrarProducto` se dedica exclusivamente a crear nuevos registros (POST). Ya no tiene que preocuparse por si estoy editando o no. Simplemente toma los datos de los inputs y los guarda como nuevos.
+
+3.  Encapsulé la lógica de Edición en el botón (`btnEditar`):
+    Dentro del bucle `for` donde muestro cada producto:
+      Creo el botón "Editar" para cada ítem de la lista.
+      Le asigno un evento `click` directo a ese botón específico.
+      Como estoy dentro del bucle, tengo acceso directo al producto actual (`productos[index]`) y a su ID único (`productos[index].id`).
+    
+    Al hacer click en "Editar":
+      Paso A: Lleno los inputs (`nombre.value`, `precio.value`, etc.) con los datos del producto actual para visualizarlos.
+      Paso B: Recojo los valores de esos mismos inputs en un objeto `nuevoProducto`.
+      Paso C: Llamo directamente a la función `putProductos` pasándole los nuevos datos y el ID del producto específico.
+    
+    De esta forma, cada botón "knows" (sabe) qué producto debe actualizar sin necesidad de variables externas.
+
+4.  Refresco la pantalla:
+    Al final de la operación, vuelvo a llamar a `mostrarProductoPantalla()` para ver los cambios reflejados al instante.
+
+5.  Corrección del error 404 en servicios:
+    Tuve un problema donde la edición fallaba con error 404. Me di cuenta de que la función `putProductos` en `servicios.js` no estaba enviando el ID en la URL. Corregí la función para que, al hacer el `fetch`, le concadene el ID al final del link (`baseLink + "/" + id`). Así el servidor sabe exactamente qué registro debe modificar.
+
+Así logré que la edición sea directa, específica y funcione correctamente sin errores.
