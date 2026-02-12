@@ -56,20 +56,6 @@ async function postProductos(producto) {
 
 }
 
-
-//segundo post (practica)
-
-
-
-
-
-
-
-
-
-
-
-
 //PUT
 
 
@@ -109,3 +95,23 @@ export { postProductos, putProductos }
 
 
 //DELETE
+
+async function deleteProductos(id){
+
+       try {
+
+        const respuesta = await fetch(baseLink + "/" + id,{
+            method:"DELETE",
+        })
+
+        const datosUsuarios= await respuesta.json();
+
+        return datosUsuarios;
+        
+    } catch (error) {
+        
+        console.error("Error al Eliminar el registro", error);
+    }
+}
+
+export{deleteProductos}

@@ -2,31 +2,24 @@
   "productos": [
     {
       "nombre": "Tomates",
-      "precio": "1000",
+      "precio": "500",
       "categoria": "Frutas",
       "stock": "46",
       "id": "20da"
     },
     {
-      "id": "02c7",
-      "nombre": "Cacique",
-      "precio": "1500",
-      "categoria": "Bebidas",
-      "stock": "100"
-    },
-    {
-      "id": "0a87",
       "nombre": "coca cola",
       "precio": "1000",
       "categoria": "bebidas",
-      "stock": "100"
+      "stock": "100",
+      "id": "0a87"
     },
     {
-      "id": "a369",
       "nombre": "manzana",
       "precio": "500",
       "categoria": "frutas",
-      "stock": "9"
+      "stock": "9",
+      "id": "a369"
     },
     {
       "id": "ea03",
@@ -36,30 +29,23 @@
       "stock": "1000"
     },
     {
-      "id": "69ae",
-      "nombre": "",
-      "precio": "",
-      "categoria": "",
-      "stock": ""
-    },
-    {
-      "id": "91e2",
-      "nombre": "",
-      "precio": "",
-      "categoria": "",
-      "stock": ""
-    },
-    {
-      "id": "3d7d",
-      "nombre": "",
-      "precio": "",
-      "categoria": "",
-      "stock": ""
-    },
-    {
-      "id": "9f4c",
+      "id": "fb7d",
       "nombre": "Tomates",
-      "precio": "800",
+      "precio": "50",
+      "categoria": "Frutas",
+      "stock": "46"
+    },
+    {
+      "id": "1740",
+      "nombre": "Cacique",
+      "precio": "1000",
+      "categoria": "Bebidas",
+      "stock": "100"
+    },
+    {
+      "id": "ecab",
+      "nombre": "Tomates",
+      "precio": "500",
       "categoria": "Frutas",
       "stock": "46"
     }
